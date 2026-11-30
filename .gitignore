@@ -1,0 +1,8 @@
+.venv/
+out/
+assets/packs/
+assets/voice/
+assets/incoming/*.zip
+__pycache__/
+*.blend1
+.DS_Store

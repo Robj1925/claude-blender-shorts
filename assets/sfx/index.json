@@ -1,0 +1,254 @@
+{
+ "pop": {
+  "file": "pop.wav",
+  "sync": 0.011,
+  "dur": 0.06,
+  "what": "A round, friendly pop that lifts into place.",
+  "source": "pop-medium-in"
+ },
+ "pop2": {
+  "file": "pop2.wav",
+  "sync": 0.01,
+  "dur": 0.04,
+  "what": "A tiny, bright pop that lifts as it appears.",
+  "source": "pop-small-in"
+ },
+ "knock": {
+  "file": "knock.wav",
+  "sync": 0.012,
+  "dur": 0.175,
+  "what": "A solid knock: a medium-sized object landing on wood.",
+  "source": "impact-medium-firm"
+ },
+ "tick": {
+  "file": "tick.wav",
+  "sync": 0.01,
+  "dur": 0.087,
+  "what": "A light, crisp tick: a small, hard object landing on stone.",
+  "source": "impact-light-hard"
+ },
+ "step": {
+  "file": "step.wav",
+  "sync": 0.012,
+  "dur": 0.166,
+  "what": "A light, muffled landing: something small dropping onto a cushion.",
+  "source": "impact-light-soft"
+ },
+ "thud": {
+  "file": "thud.wav",
+  "sync": 0.018,
+  "dur": 0.32,
+  "what": "A heavy, muffled thump: weight landing on something soft.",
+  "source": "impact-heavy-soft"
+ },
+ "slam": {
+  "file": "slam.wav",
+  "sync": 0.01,
+  "dur": 0.3,
+  "what": "A big, solid hit: crisp on top and deep underneath.",
+  "source": "impact-heavy-hard"
+ },
+ "boing": {
+  "file": "boing.wav",
+  "sync": 0,
+  "dur": 0.899,
+  "what": "A coiled spring flicked: a wobbling boing.",
+  "source": "move-spring"
+ },
+ "bounce": {
+  "file": "bounce.wav",
+  "sync": 0.011,
+  "dur": 0.926,
+  "what": "A rubber ball bouncing to rest: bonk, bonk, bonk-bonk-bonk.",
+  "source": "move-bounce"
+ },
+ "whoosh": {
+  "file": "whoosh.wav",
+  "sync": 0.209,
+  "dur": 0.517,
+  "what": "A balanced swish of air: a clear rise, a defined peak and a smooth fade.",
+  "source": "whoosh-medium-medium"
+ },
+ "swish": {
+  "file": "swish.wav",
+  "sync": 0.076,
+  "dur": 0.201,
+  "what": "A quick, clean swish through the air, with a little whistle.",
+  "source": "swish-medium"
+ },
+ "sting": {
+  "file": "sting.wav",
+  "sync": 0.011,
+  "dur": 2.178,
+  "what": "A giant drum struck hard: the crack of the stick and a big, deep boom.",
+  "source": "cinematic-drum-big"
+ },
+ "ouch": {
+  "file": "ouch.wav",
+  "sync": 0.01,
+  "dur": 0.162,
+  "what": "A crisp, solid hit with a short, bright edge.",
+  "source": "impact-medium-hard"
+ },
+ "fail": {
+  "file": "fail.wav",
+  "sync": 0,
+  "dur": 0.535,
+  "what": "A kalimba note bending down as it rings: womp.",
+  "source": "notification-failure-wobble"
+ },
+ "cheer": {
+  "file": "cheer.wav",
+  "sync": 0,
+  "dur": 0.812,
+  "what": "A small bell's clear ding (E, high).",
+  "source": "tone-ding-high"
+ },
+ "clink": {
+  "file": "clink.wav",
+  "sync": 0.052,
+  "dur": 0.112,
+  "what": "A small latch clicking shut, like a cabinet door.",
+  "source": "mechanical-latch-light"
+ },
+ "click": {
+  "file": "click.wav",
+  "sync": 0.21,
+  "dur": 0.293,
+  "what": "A small lock turning: pin clicks and a light bolt.",
+  "source": "mechanical-lock-light"
+ },
+ "creak": {
+  "file": "creak.wav",
+  "sync": 0.01,
+  "dur": 0.585,
+  "what": "Wood sliding on wood: a grainy rub.",
+  "source": "foley-wood-slide"
+ },
+ "push": {
+  "file": "push.wav",
+  "sync": 0.006,
+  "dur": 0.44,
+  "what": "A cloth swish, soft and airy.",
+  "source": "foley-fabric-slide"
+ },
+ "poof": {
+  "file": "poof.wav",
+  "sync": 0.026,
+  "dur": 0.62,
+  "what": "A poof: something vanishing in a puff of smoke, a few glints as it clears.",
+  "source": "appear-poof"
+ },
+ "applause": {
+  "file": "applause.wav",
+  "sync": 0,
+  "dur": 2.938,
+  "what": "A few people applauding warmly.",
+  "source": "celebration-applause-small"
+ },
+ "doorbell": {
+  "file": "doorbell.wav",
+  "sync": 0,
+  "dur": 1.712,
+  "what": "A doorbell: two chime bars, ding and dong.",
+  "source": "props-doorbell"
+ },
+ "splash": {
+  "file": "splash.wav",
+  "sync": 0.013,
+  "dur": 0.673,
+  "what": "Something dropping into water: a plop, a splash and drops falling back.",
+  "source": "props-splash"
+ },
+ "zip": {
+  "file": "zip.wav",
+  "sync": 0.233,
+  "dur": 0.349,
+  "what": "A quick zip in: rising to a stop.",
+  "source": "zip-in-medium"
+ },
+ "grow": {
+  "file": "grow.wav",
+  "sync": 0.003,
+  "dur": 0.693,
+  "what": "Something growing: a swell of air rising, with a stretching creak.",
+  "source": "transform-grow"
+ },
+ "shrink": {
+  "file": "shrink.wav",
+  "sync": 0,
+  "dur": 0.604,
+  "what": "Something shrinking: air falling away, tucking in at the end.",
+  "source": "transform-shrink"
+ },
+ "spin": {
+  "file": "spin.wav",
+  "sync": 0.007,
+  "dur": 1.138,
+  "what": "Something spinning fast, whirring up and winding down.",
+  "source": "move-spin"
+ },
+ "alarm": {
+  "file": "alarm.wav",
+  "sync": 0,
+  "dur": 2.314,
+  "what": "An alarm clock ringing: a hammer rattling between two bells.",
+  "source": "time-alarm"
+ },
+ "switch": {
+  "file": "switch.wav",
+  "sync": 0.01,
+  "dur": 0.032,
+  "what": "A light switch flicked: a crisp snap.",
+  "source": "mechanical-switch-light"
+ },
+ "ratchet": {
+  "file": "ratchet.wav",
+  "sync": 0,
+  "dur": 0.398,
+  "what": "A small dial or ratchet turning, quick clicks.",
+  "source": "mechanical-ratchet-light"
+ },
+ "coin": {
+  "file": "coin.wav",
+  "sync": 0.01,
+  "dur": 0.681,
+  "what": "A coin dropped on a table: it rings, bounces and rattles flat.",
+  "source": "money-coin-drop"
+ },
+ "ding": {
+  "file": "ding.wav",
+  "sync": 0,
+  "dur": 1.064,
+  "what": "A small bell's clear ding (C, middle).",
+  "source": "tone-ding-mid"
+ },
+ "success": {
+  "file": "success.wav",
+  "sync": 0,
+  "dur": 0.963,
+  "what": "Two bells rising a fifth: a clear, bright success.",
+  "source": "notification-success-chime"
+ },
+ "drip": {
+  "file": "drip.wav",
+  "sync": 0,
+  "dur": 1.417,
+  "what": "Water dripping into a basin: plink, plink.",
+  "source": "props-drip"
+ },
+ "scissors": {
+  "file": "scissors.wav",
+  "sync": 0.158,
+  "dur": 0.19,
+  "what": "Scissors sliding and snipping through paper.",
+  "source": "props-scissors"
+ },
+ "rumble": {
+  "file": "rumble.wav",
+  "sync": 0.003,
+  "dur": 1.528,
+  "what": "A quick low rumble, rolling in and away.",
+  "source": "bass-rumble-short"
+ }
+}

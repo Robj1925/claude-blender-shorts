@@ -1,0 +1,24 @@
+{
+  "title": "How you invented the ladder",
+  "slug": "ladder",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.12,
+  "lines": [
+    {"text": "Your neighbor keeps kicking his ball onto your roof, and he never comes to get it."},
+    {"text": "So you stack some crates."},
+    {"text": "Clever.", "cheer": true},
+    {"text": "But your neighbor walks right through them.", "gap": 0.4},
+    {"text": "So you lean a long pole against the wall."},
+    {"text": "But you just slide back down.", "gap": 0.3},
+    {"text": "So you tie short sticks across it, for your feet."},
+    {"text": "Genius.", "cheer": true},
+    {"text": "Except the whole thing spins around and throws you off!", "shout": true, "gap": 0.35},
+    {"text": "So you add a second pole, and now it can't spin."},
+    {"text": "Much better.", "cheer": true, "gap": 0.3},
+    {"text": "Except the bottom slides away on the grass.", "gap": 0.4},
+    {"text": "So you put rubber feet on it, and hook the top to the roof.", "gap": 0.3},
+    {"text": "Now you get the ball every time."},
+    {"text": "And your neighbor kicks it right back up.", "gap": 0.6}
+  ]
+}

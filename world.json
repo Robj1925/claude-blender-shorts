@@ -1,0 +1,8 @@
+{
+  "troublemaker": "your neighbor",
+  "troublemaker_note": "walks through your things, never says hi, never learns",
+  "you":      {"body": "male", "skin": "light", "hair": "SimpleParted", "hair_color": "#3b2a1e", "shirt": "#2aa6a1", "pants": "#2f5fb3", "shoes": "#f1f1f1"},
+  "neighbor": {"body": "male", "skin": "light", "hair": "Buzzed", "hair_color": "#5a4632", "shirt": "#d9483b", "pants": "#565c68", "sleeves": "long", "beard": true},
+  "voice": "am_michael",
+  "speed": 1.08
+}

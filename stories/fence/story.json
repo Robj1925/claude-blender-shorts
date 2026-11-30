@@ -1,0 +1,63 @@
+{
+  "title": "How you invented the fence",
+  "slug": "fence",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.12,
+  "lines": [
+    {
+      "text": "Your neighbor keeps cutting through your yard, and he never says hi."
+    },
+    {
+      "text": "So you put down a line of rocks."
+    },
+    {
+      "text": "Clever.",
+      "cheer": true
+    },
+    {
+      "text": "But he steps right over them.",
+      "gap": 0.3
+    },
+    {
+      "text": "So you tie a rope between two sticks."
+    },
+    {
+      "text": "But he just ducks under it.",
+      "gap": 0.3
+    },
+    {
+      "text": "So you nail up boards, taller than he is."
+    },
+    {
+      "text": "Genius.",
+      "cheer": true
+    },
+    {
+      "text": "Except he jumps right over the whole thing!",
+      "shout": true,
+      "gap": 0.35
+    },
+    {
+      "text": "So you stand the boards up, and cut every top into a point."
+    },
+    {
+      "text": "Much better.",
+      "cheer": true,
+      "gap": 1.0
+    },
+    {
+      "text": "Except now you are stuck inside too."
+    },
+    {
+      "text": "So you hang one piece on hinges, and add a latch.",
+      "gap": 0.3
+    },
+    {
+      "text": "Now your neighbor has to knock."
+    },
+    {
+      "text": "And you still don't say hi."
+    }
+  ]
+}
