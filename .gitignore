@@ -6,3 +6,4 @@ assets/incoming/*.zip
 __pycache__/
 *.blend1
 .DS_Store
+assets/polyhaven/

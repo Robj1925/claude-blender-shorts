@@ -1,0 +1,20 @@
+{
+  "title": "What happens inside your lock",
+  "slug": "lock",
+  "mode": "real",
+  "voice": "am_michael",
+  "speed": 1.06,
+  "gap": 0.14,
+  "lines": [
+    {"text": "This is what happens inside your door lock, every time you use your key."},
+    {"text": "Inside the lock is a small cylinder that wants to turn."},
+    {"text": "But five spring loaded pins drop into it, and block it."},
+    {"text": "Each pin is cut in two, at a different height."},
+    {"text": "When you push in the right key, its teeth lift every pin by an exact amount.", "gap": 0.25},
+    {"text": "Now all five gaps line up, right at the edge of the cylinder."},
+    {"text": "Nothing blocks it, so the cylinder turns, and the bolt slides back into the door.", "gap": 0.3},
+    {"text": "But use the wrong key, and even one pin sits too high."},
+    {"text": "The cylinder stays stuck, and so do you."}
+  ],
+  "tail": 1.0
+}

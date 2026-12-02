@@ -375,7 +375,7 @@ class Short:
             for t in times:
                 self.still(t, os.path.join(d, f"{t:06.2f}.jpg"), scale=int(a[2]) if len(a) > 2 else 33)
         elif mode == "render":
-            d = os.path.join(self.out, "frames")
+            d = os.path.join(self.out, getattr(self, "out_frames", "frames"))
             os.makedirs(d, exist_ok=True)
             self.render(d, scale=int(a[1]) if len(a) > 1 else 100,
                         start=float(a[2]) if len(a) > 2 else None, end=float(a[3]) if len(a) > 3 else None)

@@ -53,6 +53,12 @@ Open Claude Code in this folder. The two skills load by themselves.
 
 Render time for the 33 second demo on a Mac mini M4: preview about 6 minutes, final about 10 minutes.
 
+## Realistic mode (new)
+
+`/make-explainer the zipper` makes a realistic Short: "what happens inside the <object>". It uses Cycles, light from a real studio HDRI, scanned CC0 textures from Poly Haven (downloaded on first use, no account) and machined metal with depth of field. The example is `stories/lock/` (`python3 kit/make.py lock stills`, then `final`).
+
+A check still takes about 1.5 seconds. The full 35 second render takes about 3 hours on a Mac mini M4. Format: `docs/explainer-format.md`. API: `docs/real-api.md`.
+
 ## Make it yours
 
 - `world.json`: who the recurring troublemaker is, how "you" and they look, which voice.
@@ -67,4 +73,4 @@ Render time for the 33 second demo on a Mac mini M4: preview about 6 minutes, fi
 
 ## Credits
 
-Characters and animations by [Quaternius](https://quaternius.com) (CC0). Sounds from SFX Kit by Wyzowl (CC0). Font: Montserrat (OFL). Voice: Kokoro. Details in `CREDITS.md`. Code: MIT.
+Realistic mode: HDRIs and textures by [Poly Haven](https://polyhaven.com) (CC0). Characters and animations by [Quaternius](https://quaternius.com) (CC0). Sounds from SFX Kit by Wyzowl (CC0). Font: Montserrat (OFL). Voice: Kokoro. Details in `CREDITS.md`. Code: MIT.
